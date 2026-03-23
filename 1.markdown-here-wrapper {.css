@@ -1,0 +1,155 @@
+.markdown-here-wrapper {
+    font-size: 16px;
+    line-height: 1.8em;
+    letter-spacing: 0.01em;
+    background: transparent !important;
+    color: inherit !important;
+    padding: 0 !important;
+    font-weight: 200;
+  }
+  
+  /* CODE */
+  pre, code {
+    font-size: 14px;
+    font-family: Roboto, 'Courier New', Consolas, Inconsolata, Courier, monospace;
+    margin: auto 5px;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  code {
+    white-space: pre-wrap;
+    border-radius: 2px;
+    display: inline;
+    padding: 2px 4px;
+  }
+  
+  pre {
+    font-size: 15px;
+    line-height: 1.4em;
+    display: block !important;
+    padding: 10px;
+    border-radius: 4px;
+    overflow-x: auto;
+  }
+  
+  pre code {
+    white-space: pre-wrap;
+    padding: 0;
+    display: block !important;
+    background-color: transparent;
+  }
+  
+  /* EMPHASIS */
+  strong, b {
+    color: #ab1942;
+    font-weight: 500;
+  }
+  
+  em, i {
+    color: #ab1942;
+    font-style: italic;
+  }
+  
+  /* HIGHLIGHT */
+  mark {
+    background-color: rgba(255, 255, 0, 0.4);
+    padding: 2px 4px;
+    border-radius: 2px;
+  }
+  
+  /* HR */
+  hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 1.5em 0;
+  }
+  
+  /* TEXT */
+  p {
+    margin: 1.2em 0 !important;
+    line-height: 1.8em;
+  }
+  
+  /* SPACING */
+  table, pre, dl, blockquote, ul, ol {
+    margin: 10px 0;
+  }
+  
+  ul, ol {
+    padding-left: 20px;
+  }
+  
+  li {
+    margin: 6px 0;
+  }
+  
+  /* ✅ BLOCKQUOTE — BEST POSSIBLE IN WECHAT */
+  .markdown-here-wrapper blockquote {
+    border-left: 1px solid #ccc;   /* thin grey line */
+    padding-left: 10px;               /* align with other text */
+    margin: 6px 10;                 /* reduce visual height */
+    color: inherit;
+    line-height: 100%;
+  }
+
+  .markdown-here-wrapper blockquote,
+  .markdown-here-wrapper blockquote p {
+    font-size: 16px !important;
+  }
+
+  .markdown-here-wrapper blockquote p {
+    margin: 3px 0 !important;   /* smaller = shorter box */
+  }
+  
+  /* HEADINGS */
+  .markdown-here-wrapper h1,
+  .markdown-here-wrapper h2,
+  .markdown-here-wrapper h3,
+  .markdown-here-wrapper h4,
+  .markdown-here-wrapper h5,
+  .markdown-here-wrapper h6 {
+    margin: 1.5em 0 0.8em !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em;
+    color: #ca404d !important;
+  }
+  
+  h1 {
+    font-size: 24px !important;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.4em;
+  }
+  
+  h2 {
+    font-size: 20px !important;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.4em;
+  }
+  
+  h3 { font-size: 18px; }
+  h4 { font-size: 16px; }
+  
+  /* TABLES */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+  }
+  
+  table tr {
+    border-top: 1px solid #ddd;
+  }
+  
+  table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  table th, table td {
+    padding: 8px 12px;
+  }
+  
+  table th {
+    background-color: #eee;
+    font-weight: 500;
+  }
